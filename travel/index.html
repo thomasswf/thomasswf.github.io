@@ -1,0 +1,92 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Trip records and photographs, organised by journey and day."><title>Travel | Thomas Sin</title>
+<link rel="stylesheet" href="../styles.css"><style>
+.museum-main{width:min(100%,var(--container));margin-inline:auto;padding-inline:var(--gutter);padding-block:var(--space-2xl) var(--space-3xl)}
+.museum-main h1{font-size:clamp(2.4rem,6vw,4.2rem);margin-bottom:var(--space-md)}
+.museum-main h2{font-size:var(--text-title);margin:var(--space-2xl) 0 var(--space-md)}
+.museum-main h3{font-size:1.15rem}
+.lead2{color:var(--color-muted);font-size:var(--text-lead);max-width:52rem}
+.meta{color:var(--color-muted);font-size:var(--text-sm);letter-spacing:.02em}
+.visit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:var(--space-lg);margin-top:var(--space-lg)}
+.visit-card{border:.0625rem solid var(--color-rule);border-radius:var(--radius-card);overflow:hidden;text-decoration:none;background:var(--color-paper)}
+.visit-card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.visit-card div{padding:var(--space-lg)}
+.visit-card p{color:var(--color-muted)}
+.route{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:var(--space-md);margin:var(--space-lg) 0}
+.route div{border-top:.1875rem solid var(--color-accent);padding-top:var(--space-sm)}
+.route strong{display:block;font-family:var(--font-display)}
+.route span{color:var(--color-muted);font-size:var(--text-sm)}
+.pieces{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:var(--space-lg)}
+.piece{border:.0625rem solid var(--color-rule);border-radius:var(--radius-card);overflow:hidden;background:var(--color-paper)}
+.piece img{width:100%;aspect-ratio:4/3;object-fit:cover;cursor:zoom-in}
+.piece .noimg{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;background:var(--color-paper-2);color:var(--color-muted);font-family:var(--font-display);font-size:1.3rem;text-align:center;padding:1rem}
+.piece-body{padding:var(--space-md) var(--space-lg) var(--space-lg)}
+.piece-body p{color:var(--color-ink-2)}
+details.deep{margin-top:var(--space-sm);border-top:.0625rem solid var(--color-rule);padding-top:var(--space-sm)}
+details.deep summary{cursor:pointer;font-weight:600;color:var(--color-accent)}
+details.deep h4{margin:var(--space-md) 0 .25rem;font-size:.95rem}
+details.deep p{margin:.25rem 0;color:var(--color-ink-2)}
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(9.5rem,1fr));gap:.6rem;margin:var(--space-md) 0 var(--space-xl)}
+.wall button{padding:0;border:0;background:none;cursor:zoom-in}
+.wall img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:.6rem}
+.note{background:var(--color-paper-2);border-radius:var(--radius-card);padding:var(--space-lg);margin:var(--space-lg) 0}
+.timeline{border-left:.1875rem solid var(--color-rule);margin:var(--space-lg) 0;padding-left:var(--space-lg)}
+.timeline div{margin-bottom:var(--space-md)}
+.timeline strong{font-family:var(--font-display)}
+#lightbox{position:fixed;inset:0;background:var(--color-overlay);display:none;align-items:center;justify-content:center;flex-direction:column;z-index:600;padding:1rem}
+#lightbox.open{display:flex}
+#lightbox img{max-width:min(94vw,70rem);max-height:80vh;object-fit:contain;border-radius:.5rem}
+#lb-cap{color:var(--color-photo-text);margin-top:.75rem;text-align:center;max-width:60rem}
+.lb-btns{display:flex;gap:.75rem;margin-top:.75rem}
+.lb-btns button{font:600 .95rem var(--font-body);padding:.5rem 1.2rem;border-radius:999px;border:0;cursor:pointer}
+[data-lang]{display:none}
+body.lang-zh [data-lang=zh],body.lang-ja [data-lang=ja],body.lang-en [data-lang=en]{display:block}
+body.lang-zh span[data-lang=zh],body.lang-ja span[data-lang=ja],body.lang-en span[data-lang=en]{display:inline}
+.credit{font-size:.8rem;color:var(--color-muted);padding:.4rem 1rem 0}.credit a{color:var(--color-accent)}
+
+.day{margin:var(--space-2xl) 0}
+.day h2{border-bottom:.1875rem solid var(--color-rule);padding-bottom:var(--space-sm)}
+.status{display:inline-block;border:.0625rem solid var(--color-accent);color:var(--color-accent);border-radius:999px;padding:.1rem .7rem;font-size:var(--text-sm);font-weight:600}
+.wall-empty{color:var(--color-muted);background:var(--color-paper-2);border-radius:var(--radius-card);padding:var(--space-lg)}
+</style></head>
+<body class="lang-en"><a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="../" aria-label="Thomas Sin home">TS</a>
+<nav><a class="site-nav-link" data-nav="work" href="../work.html">Work</a><a class="site-nav-link" data-nav="life" href="./?lang=en">Life &amp; Travel</a><a class="site-nav-link" data-nav="hobbies" href="../interests.html">Hobbies</a><a class="site-nav-link" data-nav="museums" href="../museum/">Museums</a></nav><div class="header-actions"><div class="languages"><a href="?lang=en" data-sitelang="en">EN</a><a href="?lang=ja" data-sitelang="ja">日本語</a><a href="?lang=zh" data-sitelang="zh">繁中</a></div></div></header>
+<main id="main" class="museum-main">
+<div data-lang="zh"><h1>旅行</h1><p class="lead2">旅行紀錄與照片。每一頁按日整理行程與現場照片，備有中文、日本語與英文三版。照片牆使用壓縮版本，放大檢視。</p></div><div data-lang="ja"><h1>旅</h1><p class="lead2">旅行の記録と写真。各ページは日ごとに行程と現地写真を整理し、中文・日本語・Englishの三版を用意。写真壁は圧縮版を用い、拡大して表示。</p></div><div data-lang="en"><h1>Travel</h1><p class="lead2">Trip records and photographs. Each page organises the itinerary and on-site photographs by day, in Chinese, Japanese and English. Photo walls use compressed versions; tap to enlarge.</p></div><section class="travel-intro">
+<div data-lang="zh"><h2>關於旅行專區</h2><p>此專區按年份與行程整理旅行紀錄：每一趟旅程一頁，按日分段，記下到訪地點、飲食與所見，並附現場照片。照片牆顯示壓縮版本，放大檢視；公開版只刊登壓縮照片，並已剔除所有顯示人臉的照片。行程中參觀博物館的部分，會連結至獨立的<a href="../museum/?lang=zh">博物館專區</a>，展品詳情在該處查閱；例如大阪・京都行程頁內，12月20日的泉屋博古館與樂美術館站會連結至博物館專區對應頁面。博物館本身不在此專區列為行程卡。</p></div>
+<div data-lang="ja"><h2>旅のページについて</h2><p>このページでは旅行記録を年と行程ごとに整理する。各旅程は一ページにまとめ、日ごとに訪問地、食事、見聞を記し、現地写真を添える。写真壁は圧縮版を表示し、拡大して表示。公開版は圧縮写真のみを掲載し、顔が写る写真は除いている。行程中の博物館訪問は独立した<a href="../museum/?lang=ja">博物館ページ</a>へリンクし、作品の詳細はそちらで確認できる。例えば大阪・京都の旅程ページでは、12月20日の泉屋博古館と樂美術館の訪問が博物館ページの該当ページへリンクする。博物館自体はこのページに行程カードとして並ばない。</p></div>
+<div data-lang="en"><h2>About this travel section</h2><p>This section organises trip records by year and journey: one page per trip, divided by day, noting places visited, food and observations, with on-site photographs. Photo walls show compressed versions and open the compressed version when enlarged; this public version shows compressed photographs only, with every photo showing a face removed. Museum visits within a trip link through to the separate <a href="../museum/?lang=en">Museums section</a>, where exhibit details live — for example, within the Osaka · Kyoto trip page, the 20 December Sen-oku Hakukokan and Raku stops link to their pages in the Museums section. Museums themselves are not listed here as trip cards.</p></div>
+</section>
+<div class="visit-grid"><a class="visit-card" href="2026-12-osaka-kyoto.html"><img src="../assets/travel/osaka-kyoto/thumb/20261221_095751.webp" alt="Osaka Kyoto, December 2026"><div data-lang="zh"><div><p class="meta">2026年12月19日至22日・大阪與京都</p><h3>大阪・京都</h3><p>四日行程：大阪、京都博物館、下鴨神社與茶房。現場照片186張，整理中。12月20日參觀泉屋博古館與樂美術館，詳情連結至博物館專區。</p><p><span class="status">整理中</span></p></div></div><div data-lang="ja"><div><p class="meta">2026年12月19日〜22日・大阪と京都</p><h3>大阪・京都</h3><p>四日間の行程：大阪、京都の博物館、下鴨神社と茶房。現地写真186点、整理中。12月20日は泉屋博古館と樂美術館を訪問。詳細は博物館ページへリンクする。</p><p><span class="status">整理中</span></p></div></div><div data-lang="en"><div><p class="meta">19–22 December 2026 · Osaka and Kyoto</p><h3>Osaka · Kyoto</h3><p>Four days: Osaka, Kyoto museums, Shimogamo Shrine and tea houses. 186 on-site photographs, in progress. The 20 December museum visits — Sen-oku Hakukokan and Raku — link through to the Museums section.</p><p><span class="status">In progress</span></p></div></div></a></div>
+</main>
+<footer><span>© Thomas Sin</span><span>Engineering / Reliability / Curiosity</span></footer>
+<div id="lightbox"><img id="lb-img" alt=""><div id="lb-cap"></div>
+<div class="lb-btns"><button id="lb-prev">‹ Prev</button><button id="lb-close">Close</button><button id="lb-next">Next ›</button></div></div>
+<script>
+function setLang(l){document.body.className='lang-'+l;document.documentElement.lang=(l=='zh'?'zh-Hant':l);
+document.querySelectorAll('.languages a[data-sitelang]').forEach(a=>a.classList.toggle('active',a.dataset.sitelang==l));
+try{localStorage.setItem('site-lang',l)}catch(e){}}
+document.querySelectorAll('.languages a[data-sitelang]').forEach(a=>a.onclick=e=>{e.preventDefault();setLang(a.dataset.sitelang);history.replaceState(null,'','?lang='+a.dataset.sitelang);});
+function initialLang(){var q=new URLSearchParams(location.search).get('lang');if(['zh','ja','en'].includes(q))return q;try{var s=localStorage.getItem('site-lang');if(['zh','ja','en'].includes(s))return s;}catch(e){}try{if(document.referrer){var p=new URL(document.referrer).pathname;if(/(^|\/)zh(\/|$)/.test(p))return 'zh';if(/(^|\/)ja(\/|$)/.test(p))return 'ja';if(/(^|\/)(index|work|life|interests)\.html$/.test(p)||p.endsWith('/'))return 'en';}}catch(e){}return 'zh';}
+setLang(initialLang());
+let lbItems=[],lbIdx=0;
+function lbShow(){const it=lbItems[lbIdx];document.getElementById('lb-img').src=it.full;
+const l=document.body.className.replace('lang-','');
+document.getElementById('lb-cap').textContent=(lbIdx+1)+' / '+lbItems.length+'  '+(it['cap_'+l]||it.cap_en||'');}
+function lbOpen(items,idx){lbItems=items;lbIdx=idx;document.getElementById('lightbox').classList.add('open');lbShow();}
+document.querySelectorAll('[data-full]').forEach(el=>{el.addEventListener('click',()=>{
+const group=el.dataset.group||'all';
+const items=[...document.querySelectorAll('[data-full]')].filter(x=>(x.dataset.group||'all')==group)
+.map(x=>({full:x.dataset.full,cap_zh:x.dataset.capZh,cap_ja:x.dataset.capJa,cap_en:x.dataset.capEn}));
+lbOpen(items,items.findIndex(x=>x.full==el.dataset.full));});});
+document.getElementById('lb-close').onclick=()=>document.getElementById('lightbox').classList.remove('open');
+document.getElementById('lb-prev').onclick=()=>{lbIdx=(lbIdx-1+lbItems.length)%lbItems.length;lbShow();};
+document.getElementById('lb-next').onclick=()=>{lbIdx=(lbIdx+1)%lbItems.length;lbShow();};
+document.addEventListener('keydown',e=>{if(!document.getElementById('lightbox').classList.contains('open'))return;
+if(e.key=='Escape')document.getElementById('lightbox').classList.remove('open');
+if(e.key=='ArrowLeft')document.getElementById('lb-prev').click();
+if(e.key=='ArrowRight')document.getElementById('lb-next').click();});
+
+</script><script id="travel-nav-lang">(function(){var L={en:{work:['Work','../work.html'],life:['Life & Travel','./?lang=en'],hobbies:['Hobbies','../interests.html'],museums:['Museums','../museum/?lang=en'],home:'../'},zh:{work:['工作','../zh/work.html'],life:['生活・旅行','./?lang=zh'],hobbies:['興趣','../zh/interests.html'],museums:['博物館','../museum/?lang=zh'],home:'../zh/'},ja:{work:['仕事','../ja/work.html'],life:['暮らし・旅','./?lang=ja'],hobbies:['趣味','../ja/interests.html'],museums:['博物館','../museum/?lang=ja'],home:'../ja/'}};function upd(l){if(!L[l])l='zh';document.querySelectorAll('.site-nav-link').forEach(function(a){var v=L[l][a.dataset.nav];if(v){a.textContent=v[0];a.href=v[1];}});var b=document.querySelector('header .brand');if(b)b.href=L[l].home;}function init(){var q=new URLSearchParams(location.search).get('lang');if(L[q])return q;try{var s=localStorage.getItem('site-lang');if(L[s])return s;}catch(e){}try{if(document.referrer){var p=new URL(document.referrer).pathname;if(/(^|\/)zh(\/|$)/.test(p))return 'zh';if(/(^|\/)ja(\/|$)/.test(p))return 'ja';}}catch(e){}return 'zh';}upd(init());document.querySelectorAll('.languages a[data-sitelang]').forEach(function(a){a.addEventListener('click',function(){upd(a.dataset.sitelang);});});})();</script></body></html>
