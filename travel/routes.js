@@ -19,6 +19,40 @@
   window.routeMap = function (element, groups, fallback, world=false) {
     let map, current;
     const pins = new Map();
+    // Offsets are purely visual. Keep the saved coordinates and polyline unchanged.
+    function separatePins(L) {
+      const used=[];
+      for(const marker of pins.values()){
+        const anchor=map.latLngToLayerPoint(marker.getLatLng());
+        const icon=marker.getElement();
+        let offset=[0,0];
+        for(let radius=0;radius<=128;radius+=32){
+          let found=false;
+          for(let step=0;step<16;step++){
+            const angle=step*Math.PI/8;
+            const candidate=[Math.round(radius*Math.cos(angle)),Math.round(radius*Math.sin(angle))];
+            const point=anchor.add(candidate);
+            const visible=map.layerPointToContainerPoint(point),size=map.getSize();
+            if(visible.x<14||visible.x>size.x-14||visible.y<14||visible.y>size.y-14)continue;
+            if(used.every(other=>point.distanceTo(other)>=31)){
+              used.push(point);
+              offset=candidate;
+              found=true;
+              break;
+            }
+          }
+          if(found)break;
+        }
+        icon.style.left=offset[0]+'px';
+        icon.style.top=offset[1]+'px';
+        if(marker.guide)marker.guide.remove();
+        if(offset[0]||offset[1]){
+          marker.guide=L.polyline([marker.getLatLng(),map.layerPointToLatLng(anchor.add(offset))],{
+            color:icon.style.getPropertyValue('--tone'),weight:1.4,interactive:false
+          }).addTo(map);
+        }
+      }
+    }
     const points = groups.flatMap(g => g.items.map(s => s.point));
     const start = async () => {
       if (!element.isConnected || !element.clientWidth) return;
@@ -40,6 +74,7 @@
           items.forEach(s => {
             const icon = L.divIcon({className:'pin',html:String(s.number),iconSize:[26,26],iconAnchor:[13,13]});
             const marker=L.marker(s.point,{icon,title:s.name,alt:s.name,riseOnHover:true}).addTo(map);
+            marker.getElement().setAttribute('aria-label',s.number+' · '+s.name);
             marker.getElement().style.setProperty('--tone',color);
             const jump=()=>{
               const target=new URL(s.url,location.href);
@@ -53,6 +88,8 @@
             pins.set(s.url,marker);
           });
         });
+        map.on('moveend resize',()=>separatePins(L));
+        separatePins(L);
         focus(current);
       }catch{
         element.hidden=true;

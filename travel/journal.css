@@ -51,7 +51,7 @@ figcaption{margin-top:.7rem;letter-spacing:.03em;text-align:right}
 summary::-webkit-details-marker{display:none}
 .map{height:clamp(170px,32vh,350px);background:#e6eade;isolation:isolate;z-index:0}
 .mapnote{padding:.6rem 1rem;font-size:.76rem;margin:0}
-.pin{display:grid;place-items:center;border-radius:50%;color:white;background:var(--tone);font:bold 12px var(--font-body);border:2px solid white;box-shadow:0 1px 5px #18281733}
+.leaflet-container .pin{display:grid;place-items:center;border-radius:50%;color:white;background:var(--tone);font:bold 12px var(--font-body);border:2px solid white;box-shadow:0 1px 5px #18281733}
 .pin.here{outline:3px solid var(--tone);outline-offset:1px}
 .route{list-style:none;margin:0;padding:0 0 .6rem}
 .route a{display:flex;gap:.8rem;padding:.55rem 1rem;align-items:baseline;font-size:.88rem}

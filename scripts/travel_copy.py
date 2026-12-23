@@ -123,7 +123,7 @@ def build(a):
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">""")
-        (out/PAGE).write_text(html.replace('src="routes.js"','src="local.js"'))
+        (out/PAGE).write_text(html.replace('src="routes.js?v=2"','src="local.js"'))
         (out/'travel/local.js').write_text(LOCAL)
         (out/'travel/journal.css').open('a').write('\nheader nav,.links,.back,footer a:first-child,.overview,.mapnote,.map{display:none!important}.brand{pointer-events:none}\n')
     print(f'{changed} matching originals. Output in {out}')
