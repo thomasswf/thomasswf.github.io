@@ -1,0 +1,1004 @@
+{
+ "days": [
+  {
+   "date": "2026-12-19",
+   "stops": [
+    {
+     "id": "stop-2026-12-19-1",
+     "title": [
+      "羽田空港・午餐",
+      "羽田空港・昼食",
+      "Haneda Airport · Lunch"
+     ],
+     "body": [
+      [
+       "在羽田吃過燒肉，登機飛往關西。"
+      ],
+      [
+       "羽田で焼肉を食べて、関西行きの便へ。"
+      ],
+      [
+       "Yakiniku at Haneda before the flight to Kansai."
+      ]
+     ],
+     "query": "羽田空港"
+    },
+    {
+     "id": "stop-2026-12-19-2",
+     "title": [
+      "前往關西空港",
+      "関西空港へ",
+      "Flight to Kansai Airport"
+     ],
+     "body": [
+      [
+       "飛往關西。富士山戴着笠雲，我拍了幾張。"
+      ],
+      [
+       "関西へ。笠雲の富士山を何枚か撮った。"
+      ],
+      [
+       "Flew to Kansai. Mt Fuji had a cap cloud; I took a few frames."
+      ]
+     ],
+     "query": "関西空港"
+    },
+    {
+     "id": "stop-2026-12-19-3",
+     "title": [
+      "難波・本町",
+      "なんば・本町",
+      "Namba and Honmachi"
+     ],
+     "body": [
+      [
+       "先去難波，再沿人潮慢慢走回本町。"
+      ],
+      [
+       "難波に寄ってから、人混みの中をゆっくり本町へ。"
+      ],
+      [
+       "From Namba back to Honmachi at the pace of the crowd."
+      ]
+     ],
+     "query": "難波 大阪"
+    },
+    {
+     "id": "stop-2026-12-19-5",
+     "title": [
+      "お好み鉄板酒場 どら十・晚餐",
+      "お好み鉄板酒場 どら十・夕食",
+      "Dinner at Doraju"
+     ],
+     "body": [
+      [
+       "這家的大阪燒是我吃過最好吃的。我去的時候店內很擠，周圍不少外國旅客——說起來，我自己也是從海外來的。"
+      ],
+      [
+       "今まで食べたお好み焼きで一番だった。行ったときは混んでいて、外国人旅行者も多かった。"
+      ],
+      [
+       "Best okonomiyaki I've ever had. It was packed when I went, with plenty of overseas visitors around."
+      ]
+     ],
+     "point": [
+      34.675,
+      135.501
+     ],
+     "query": "お好み鉄板酒場 どら十 大阪"
+    },
+    {
+     "id": "stop-2026-12-19-6",
+     "title": [
+      "gelamu.・意式冰淇淋",
+      "gelamu.・ジェラート",
+      "Gelato at gelamu."
+     ],
+     "body": [
+      [
+       "吃完還去吃冰淇淋。有點過量。"
+      ],
+      [
+       "そのあとジェラート。少し食べ過ぎ。"
+      ],
+      [
+       "Gelato after that. A bit much."
+      ]
+     ],
+     "point": [
+      34.671,
+      135.5015
+     ],
+     "query": "gelamu 心斎橋"
+    },
+    {
+     "id": "stop-2026-12-19-7",
+     "title": [
+      "たこ焼き酒場 たこ太・章魚燒宵夜",
+      "たこ焼き酒場 たこ太・たこ焼きの夜食",
+      "Late-night takoyaki at Takota"
+     ],
+     "body": [
+      [
+       "最後還有章魚燒宵夜。真的很飽。"
+      ],
+      [
+       "最後にたこ焼き。さすがに満腹。"
+      ],
+      [
+       "Then takoyaki on top. Properly full."
+      ]
+     ],
+     "point": [
+      34.682,
+      135.5005
+     ],
+     "query": "たこ焼き酒場 たこ太 御堂筋本町"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "stops": [
+    {
+     "id": "stop-2026-12-20-1",
+     "title": [
+      "大阪往京都",
+      "大阪から京都へ",
+      "Osaka to Kyoto"
+     ],
+     "body": [
+      [
+       "本町 → 西梅田 → 大阪站 → 京都站"
+      ],
+      [
+       "本町 → 西梅田 → 大阪駅 → 京都駅"
+      ],
+      [
+       "Honmachi → Nishi-Umeda → Osaka Station → Kyoto Station"
+      ]
+     ],
+     "query": "京都駅"
+    },
+    {
+     "id": "stop-2026-12-20-2",
+     "title": [
+      "koan・咖啡",
+      "koan・カフェ",
+      "koan · Coffee"
+     ],
+     "body": [
+      [
+       "到京都先坐下喝一杯拿鐵。陶杯是啞光面，桌子是原木，不平。"
+      ],
+      [
+       "まずラテ。マットな陶器のカップ、原木の机は平らじゃない。"
+      ],
+      [
+       "First, a latte. Matte ceramic cup; the raw-wood table wasn't flat."
+      ]
+     ],
+     "point": [
+      35.021,
+      135.793
+     ],
+     "query": "koan 京都"
+    },
+    {
+     "id": "stop-2026-12-20-3",
+     "title": [
+      "アンドブルコーヒー・咖啡",
+      "アンドブルコーヒー・カフェ",
+      "And Bull Coffee · Coffee"
+     ],
+     "body": [
+      [
+       "第二杯咖啡。窗邊那隻小狗，正騎着摩托車。"
+      ],
+      [
+       "二軒目の窓辺には、スクーターに乗った犬がいた。"
+      ],
+      [
+       "A second coffee. A little dog on a scooter had the window seat."
+      ]
+     ],
+     "point": [
+      35.011,
+      135.793
+     ],
+     "query": "アンドブルコーヒー 京都"
+    },
+    {
+     "id": "stop-2026-12-20-museum",
+     "title": [
+      "泉屋博古館・特別展",
+      "泉屋博古館・特別展",
+      "Sen-oku Hakukokan Museum · Special exhibitions"
+     ],
+     "body": [
+      [
+       "虎卣是一隻老虎抱着人。我站在前面看了很久，先看虎耳與爪，再看人被抱住的姿勢，越看越覺得不像單純的容器。青銅的綠鏽在燈下很沉，照片拍不出那個重量感。",
+       "泉屋博古館特別展最後一日：中國青銅器、住友春翠收藏。展品詳情見博物館專區。"
+      ],
+      [
+       "虎卣は虎が人を抱えている。しばらく立って見ていた。",
+       "特別展最終日。中国青銅器と住友春翠コレクション。詳細は博物館ページへ。"
+      ],
+      [
+       "The tiger you vessel is a tiger holding a person. I stood there a while.",
+       "Final day of the special exhibitions: Chinese bronzes, Sumitomo Shunsui collection. Details in the Museums section."
+      ]
+     ],
+     "point": [
+      35.0206,
+      135.791
+     ],
+     "query": "泉屋博古館"
+    },
+    {
+     "id": "stop-2026-12-20-4",
+     "title": [
+      "喫茶ジン・午餐",
+      "喫茶ジン・昼食",
+      "Lunch at Kissa Jin"
+     ],
+     "body": [
+      [
+       "離開泉屋博古館，在喫茶ジン吃午餐，午後再去看茶碗。"
+      ],
+      [
+       "泉屋博古館から喫茶ジンへ。昼食のあとは茶碗を見に行く。"
+      ],
+      [
+       "Lunch at Kissa Jin between the bronzes at Sen-oku and the tea bowls at Raku."
+      ]
+     ],
+     "point": [
+      35.032,
+      135.745
+     ],
+     "query": "喫茶ジン 京都 西陣"
+    },
+    {
+     "id": "stop-2026-12-20-raku",
+     "title": [
+      "樂美術館・菊花繚乱",
+      "樂美術館・菊花繚乱",
+      "Raku Museum · Chrysanthemums"
+     ],
+     "body": [
+      [
+       "從初代到當代，同樣是菊花，放在不同年代的茶碗上，畫法各有不同。"
+      ],
+      [
+       "初代から当代まで、同じ菊の花でも、茶碗ごとに表し方が違う。"
+      ],
+      [
+       "The same chrysanthemum kept turning up on the tea bowls. From one generation to the next, each potter drew it differently."
+      ]
+     ],
+     "point": [
+      35.0325,
+      135.758
+     ],
+     "query": "樂美術館"
+    },
+    {
+     "id": "stop-2026-12-20-5",
+     "title": [
+      "河井寬次郎記念館",
+      "河井寬次郎記念館",
+      "Kawai Kanjiro Memorial House"
+     ],
+     "body": [
+      [
+       "故居、工房與登窯全在同一個院子裏。茶室望出去是庭園；後面鐘渓窯一格格窯室，耐火磚砌得很厚。陳列櫃中間有一隻手形雕塑，背後四字書法我讀不出來。"
+      ],
+      [
+       "旧宅も工房も登り窯も同じ敷地。茶室から庭、奥に鐘渓窯。展示ケースの手の彫刻の後ろの四字は読めなかった。"
+      ],
+      [
+       "Home, workshop and climbing kiln, all in one yard. Tea room facing the garden; the Shokei kiln behind it, chamber after chamber of firebrick. A hand-shaped sculpture in a case, four characters behind it I couldn't read."
+      ]
+     ],
+     "point": [
+      34.996,
+      135.773
+     ],
+     "query": "河井寬次郎記念館"
+    },
+    {
+     "id": "stop-2026-12-20-6",
+     "title": [
+      "午後小休・店名待確認",
+      "午後の休憩・店名未確認",
+      "Afternoon break · café unconfirmed"
+     ],
+     "body": [
+      [
+       "下午再喝咖啡，配三明治。坐一會兒才去吃晚餐。"
+      ],
+      [
+       "午後のコーヒーとサンドイッチ。少し休んで夕食へ。"
+      ],
+      [
+       "Afternoon coffee and sandwiches. A sit-down before dinner."
+      ]
+     ]
+    },
+    {
+     "id": "stop-2026-12-20-7",
+     "title": [
+      "宮川豚衛門・林SPF炸豬排晚餐",
+      "宮川豚衛門・林SPFとんかつの夕食",
+      "Miyagawa Tonemon · Hayashi SPF tonkatsu dinner"
+     ],
+     "body": [
+      [
+       "炸豬排。走了一整天，這一餐最實在。"
+      ],
+      [
+       "とんかつ。一日歩いたあとはこれが一番効いた。"
+      ],
+      [
+       "Tonkatsu. After a full day on my feet, this was the meal that counted."
+      ]
+     ],
+     "point": [
+      35.004,
+      135.768
+     ],
+     "query": "宮川豚衛門 京都"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "stops": [
+    {
+     "id": "stop-2026-12-21-1",
+     "title": [
+      "下鴨神社與糺之森",
+      "下鴨神社と糺の森",
+      "Shimogamo Shrine and Tadasu no Mori"
+     ],
+     "body": [
+      [
+       "糺之森比想像中大。言社只有七座，卻要分守十二生肖，我在那裏找了很久。"
+      ],
+      [
+       "思ったより広い糺の森。十二支を祀る言社は七つしかなくて、ずいぶん探した。"
+      ],
+      [
+       "Tadasu no Mori was bigger than I expected. I spent a while looking for all twelve zodiac animals before realising they share seven shrines."
+      ]
+     ],
+     "point": [
+      35.038,
+      135.772
+     ],
+     "query": "下鴨神社"
+    },
+    {
+     "id": "stop-2026-12-21-2",
+     "title": [
+      "京の館 宝泉",
+      "京の館 宝泉",
+      "Kyo no Yakata Hosen"
+     ],
+     "body": [
+      [
+       "本來去加茂みたらし茶屋，臨時改來宝泉。改得對。望着苔庭吃蕨餅、喝抹茶，還有溫熱的善哉。"
+      ],
+      [
+       "加茂みたらし茶屋の予定を変更して宝泉へ。変えて正解だった。苔庭を見ながらわらび餅と抹茶、温ぜんざい。"
+      ],
+      [
+       "We swapped the planned Kamo Mitarashi Chaya for Hosen. Right call. Warabi mochi, matcha and warm zenzai facing the moss garden."
+      ]
+     ],
+     "point": [
+      35.045,
+      135.77
+     ],
+     "query": "京の館 宝泉"
+    },
+    {
+     "id": "stop-2026-12-21-3",
+     "title": [
+      "京料理 かじ午餐",
+      "京料理 かじの昼食",
+      "Lunch at Kyo-ryori Kaji"
+     ],
+     "body": [
+      [
+       "午餐逐道上，我逐道拍。店員逐道講，我記得多少寫多少。",
+       "這一餐照片較多，因為每一道都拍了；下面按上菜次序放。"
+      ],
+      [
+       "一品ずつ出て、一品ずつ撮った。店員の説明で覚えている分だけ書く。"
+      ],
+      [
+       "Course by course, photo by photo. I wrote down what I remembered of the staff explanations."
+      ]
+     ],
+     "point": [
+      35.01,
+      135.762
+     ],
+     "query": "京料理 かじ 京都"
+    },
+    {
+     "id": "stop-2026-12-21-4",
+     "title": [
+      "京都御苑",
+      "京都御苑",
+      "Kyoto Gyoen"
+     ],
+     "body": [
+      [
+       "飯後走進京都御苑。大片砂地上，松樹的影子拖得很長。"
+      ],
+      [
+       "食後の京都御苑。広い砂利道に松の影が長く伸びていた。"
+      ],
+      [
+       "After lunch the pines cast long shadows across the gravel at Kyoto Gyoen."
+      ]
+     ],
+     "point": [
+      35.025,
+      135.762
+     ],
+     "query": "京都御苑"
+    },
+    {
+     "id": "stop-2026-12-21-5",
+     "title": [
+      "京都やまほん",
+      "京都やまほん",
+      "Kyoto Yamahon"
+     ],
+     "body": [
+      [
+       "買了兩隻茶杯。灰白釉，刷痕不一樣；杯身粗糙的質地被外層滑釉包住，摸起來是滑的。作者是誰，我還不知道。店裏茶碗很多，我挑了很久，最後選這兩隻，是因為放在一起不完全一樣。回家再看杯底。"
+      ],
+      [
+       "茶杯を二客買った。灰白釉、刷毛目はそれぞれ違う。粗い素地を滑らかな釉が包んでいて、手触りは滑らか。作者はまだ分からない。"
+      ],
+      [
+       "Bought two tea cups. Grey-white glaze, brush marks that do not match; the rough body is covered by a smooth outer glaze, so they feel smooth in the hand. I still don't know who made them."
+      ]
+     ],
+     "point": [
+      35.011,
+      135.767
+     ],
+     "query": "京都やまほん"
+    },
+    {
+     "id": "stop-2026-12-21-6",
+     "title": [
+      "鴨川河畔",
+      "鴨川のほとり",
+      "Along the Kamo River"
+     ],
+     "body": [
+      [
+       "沿鴨川走去茶房。岸邊有一隻蒼鷺，站了一會兒，飛走。我連拍拍到了牠起飛。"
+      ],
+      [
+       "鴨川沿いに歩いた。アオサギがいて、しばらくして飛んだ。連写で撮れた。"
+      ],
+      [
+       "Walked along the Kamo River. A heron stood at the bank, then took off. The burst caught it."
+      ]
+     ],
+     "point": [
+      35.009,
+      135.772
+     ],
+     "query": "鴨川 京都"
+    },
+    {
+     "id": "stop-2026-12-21-7",
+     "title": [
+      "茶房居雨・白霖",
+      "茶房居雨・白霖",
+      "Sabo Kyu · Hakurin"
+     ],
+     "body": [
+      [
+       "這裏最好的是環境。日本樂器音樂放得很輕，說話聲也自然跟著放低。坐在榻榻米上，面前是床之間掛軸、石盤與黑碗；天黑之後，庭園的燈一盞盞亮起來。",
+       "先看茶葉，後喝茶。店員把茶葉排開逐一介紹，我聞了幾款，記住的只有先後次序。四小碟排在木盤上。粉紅色和菓子放在粗石盤上，抹茶是黑碗。喝到天全黑。",
+       "白霖茶單（菜單照片所載）：原創拼配、つゆひかり、有機烏龍茶、柚子・生薑・和紅茶煎茶、焙茶、和紅茶與香料、蘋果・烏龍茶・白折茶、炒製茉莉花茶。"
+      ],
+      [
+       "ここは環境が一番よかった。侘び寂びの禅の空間で、背景に柔らかい日本の楽器の音楽。座敷、床の間の掛軸、石皿、黒い茶碗。暗くなると庭に灯りが入った。",
+       "まず茶葉を見て、それから飲む。木盆に四つの小皿。桃色の和菓子は粗い石皿、抹茶は黒い茶碗。真っ暗になるまでいた。",
+       "白霖の茶単：オリジナルブレンド、つゆひかり、有機ウーロン茶、柚子と生姜と和紅茶の煎茶、ほうじ茶、和紅茶とスパイス、林檎と烏龍茶と白折茶、茶炒りジャスミン茶。"
+      ],
+      [
+       "The best part here was the room itself. They've set it up as wabi-sabi, Japanese zen, with soft Japanese instrumental music in the background. Tatami, a scroll in the tokonoma, stone plate, black bowl; after dark, lights in the garden. It is all in the photos.",
+       "Leaves first, then tea. Four small dishes on a wooden tray. Pink wagashi on a rough stone plate, matcha in a black bowl. We stayed until it was fully dark.",
+       "Hakurin tea list, from the menu photo: original blend, Tsuyuhikari, organic oolong, yuzu-ginger-wakocha sencha, hojicha, wakocha and spice, apple-oolong-shiraorecha, roasted jasmine."
+      ]
+     ],
+     "point": [
+      35.003,
+      135.774
+     ],
+     "query": "茶房居雨 京都"
+    },
+    {
+     "id": "stop-2026-12-21-8",
+     "title": [
+      "錦市場",
+      "錦市場",
+      "Nishiki Market"
+     ],
+     "body": [
+      [
+       "從茶房走到錦市場，又回到人群裏。"
+      ],
+      [
+       "茶房を出て錦市場へ。また人波の中。"
+      ],
+      [
+       "Out of the tea room and back into the crowds at Nishiki Market."
+      ]
+     ],
+     "point": [
+      35.005,
+      135.765
+     ],
+     "query": "錦市場"
+    },
+    {
+     "id": "stop-2026-12-21-zzz365",
+     "title": [
+      "zzz365 京都店",
+      "zzz365 京都店",
+      "zzz365 Kyoto"
+     ],
+     "body": [
+      [
+       "錦市場之後餓得不行，薯條剛好填補了空腹。之後回去休息，才去晚餐約。"
+      ],
+      [
+       "錦市場のあと腹が減りすぎて、ポテトでつないだ。そのあと休んで、夕食の約束へ。"
+      ],
+      [
+       "After Nishiki I was starving; the fries filled the gap. Then I rested before dinner."
+      ]
+     ],
+     "point": [
+      35.0052,
+      135.7658
+     ],
+     "query": "zzz365 京都店"
+    },
+    {
+     "id": "stop-2026-12-21-9",
+     "title": [
+      "創作居酒屋あかり堂晚餐",
+      "創作居酒屋あかり堂の夕食",
+      "Dinner at Akari-do"
+     ],
+     "body": [
+      [
+       "居酒屋的晚餐，點了出汁卷玉子和唐揚雞。"
+      ],
+      [
+       "居酒屋でだし巻き玉子と唐揚げ。"
+      ],
+      [
+       "Rolled omelette with dashi and fried chicken at the izakaya."
+      ]
+     ],
+     "point": [
+      34.987,
+      135.759
+     ],
+     "query": "創作居酒屋 あかり堂 京都"
+    },
+    {
+     "id": "stop-2026-12-21-10",
+     "title": [
+      "京都塔夜景",
+      "京都タワーの夜景",
+      "Kyoto Tower at night"
+     ],
+     "body": [
+      [
+       "京都塔亮了燈，看了一會兒才回去休息。"
+      ],
+      [
+       "京都タワーが光っていた。"
+      ],
+      [
+       "Kyoto Tower was lit up."
+      ]
+     ],
+     "query": "京都タワー",
+     "point": [
+      34.9874,
+      135.7593
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "stops": [
+    {
+     "id": "stop-2026-12-22-1",
+     "title": [
+      "京都國立博物館",
+      "京都国立博物館",
+      "Kyoto National Museum"
+     ],
+     "body": [
+      [
+       "館內不准攝影，我只拍了外面：紅磚舊館、新館前面那條長水池。商店有一幅複製品，左畫右字，是《紫式部日記繪卷》斷簡，不是《源氏物語》。"
+      ],
+      [
+       "館内は撮影禁止。外だけ撮った。赤煉瓦の旧館と、長い水盤。売店の複製は左に絵、右に詞書。「紫式部日記絵巻」断簡で、『源氏物語』ではない。"
+      ],
+      [
+       "No photos inside, so I shot the outside: red-brick old building, long reflecting pool. The shop reproduction, painting left, text right, is a Murasaki Shikibu Diary Emaki fragment — not Genji."
+      ]
+     ],
+     "point": [
+      34.989,
+      135.774
+     ],
+     "query": "京都国立博物館"
+    },
+    {
+     "id": "stop-2026-12-22-2",
+     "title": [
+      "三十三間堂",
+      "三十三間堂",
+      "Sanjusangendo"
+     ],
+     "body": [
+      [
+       "走過去。堂很長，長得拍不完。裏面的像拍不到。",
+       "一千零一尊立像之中，有一百二十四尊是1164年創建時留下的，躲過了1249年的火災。"
+      ],
+      [
+       "歩いて行った。堂が長くて画角に入りきらない。中は撮れない。",
+       "千一体のうち124体は1164年の創建時のもので、1249年の火災を免れた。"
+      ],
+      [
+       "Walked over. The hall is too long to fit in one frame, and the statues inside can't be photographed.",
+       "124 of the 1,001 standing statues date from 1164 and survived the 1249 fire."
+      ]
+     ],
+     "point": [
+      34.988,
+      135.772
+     ],
+     "query": "三十三間堂"
+    },
+    {
+     "id": "stop-2026-12-22-3",
+     "title": [
+      "七條一帶與咖啡",
+      "七条界隈とコーヒー",
+      "Shichijo streets and coffee"
+     ],
+     "body": [
+      [
+       "七條走了一會兒。那家町家招牌我讀不出來，不知道是甚麼。之後喝拿鐵，吃起司熱三明治。"
+      ],
+      [
+       "七条を歩いた。あの町家の看板は読めなかった。そのあとラテとチーズホットサンド。"
+      ],
+      [
+       "Walked around Shichijo. I could not read that machiya's sign. Then a latte and a cheese hot sandwich."
+      ]
+     ],
+     "query": "京都 七条",
+     "point": [
+      34.989,
+      135.769
+     ]
+    },
+    {
+     "id": "stop-2026-12-22-4",
+     "title": [
+      "OPEN All-Day Dining午餐",
+      "OPEN All-Day Diningの昼食",
+      "Lunch at OPEN All-Day Dining"
+     ],
+     "body": [
+      [
+       "午餐是丹波雞排飯。"
+      ],
+      [
+       "昼食は丹波鶏のステーキとご飯。"
+      ],
+      [
+       "Tamba chicken steak and rice for lunch. "
+      ]
+     ],
+     "point": [
+      34.993,
+      135.771
+     ],
+     "query": "OPEN All-Day Dining"
+    },
+    {
+     "id": "stop-2026-12-22-5",
+     "title": [
+      "鴨川與蒼鷺",
+      "鴨川とアオサギ",
+      "Kamo River and a grey heron"
+     ],
+     "body": [
+      [
+       "又走鴨川。淺灘又有一隻蒼鷺，這次近很多。"
+      ],
+      [
+       "また鴨川。浅瀬にまたアオサギ、今度はずっと近かった。"
+      ],
+      [
+       "Kamo River again. Another heron in the shallows, much closer this time."
+      ]
+     ],
+     "point": [
+      35.003,
+      135.772
+     ],
+     "query": "鴨川"
+    },
+    {
+     "id": "stop-2026-12-22-6",
+     "title": [
+      "桃青ギャラリー",
+      "桃青ギャラリー",
+      "Tosei Gallery"
+     ],
+     "body": [
+      [
+       "中京區的桃青ギャラリー正在辦「壺展」。九位作家的壺在木架上排成一列，我還分不出哪一件出自誰的手。"
+      ],
+      [
+       "中京区の桃青ギャラリーで「壺展」を見た。木棚に並ぶ九人の作品。どれが誰の壺か、まだ見分けられない。"
+      ],
+      [
+       "At Tosei Gallery in Nakagyo, vessels by nine artists lined the wooden shelves. I still couldn’t tell whose hands had made which pot."
+      ]
+     ],
+     "point": [
+      35.011,
+      135.768
+     ],
+     "query": "桃青ギャラリー"
+    },
+    {
+     "id": "stop-2026-12-22-7",
+     "title": [
+      "琵琶湖・なぎさ公園",
+      "琵琶湖・なぎさ公園",
+      "Lake Biwa · Nagisa Park"
+     ],
+     "body": [
+      [
+       "琵琶湖邊坐了一會兒。欄杆上一排海鷗，不動。"
+      ],
+      [
+       "琵琶湖のほとりで座った。手すりにカモメが並んで、動かなかった。"
+      ],
+      [
+       "Sat by Lake Biwa. A row of gulls on the railing, not moving."
+      ]
+     ],
+     "point": [
+      35.017,
+      135.864
+     ],
+     "query": "なぎさ公園 大津"
+    },
+    {
+     "id": "stop-2026-12-22-8",
+     "title": [
+      "Roastery Cafe Yogiyo（大津）",
+      "Roastery Cafe Yogiyo（大津）",
+      "Roastery Cafe Yogiyo, Otsu"
+     ],
+     "body": [
+      [
+       "湖邊咖啡。兩杯拿鐵加蛋糕，烘焙機就在店裏面。"
+      ],
+      [
+       "湖畔でコーヒー。ラテ二杯とケーキ、焙煎機が店の中にあった。"
+      ],
+      [
+       "Coffee by the lake. Two lattes, cake, and the roaster right there in the shop."
+      ]
+     ],
+     "query": "Roastery Cafe Yogiyo 大津"
+    },
+    {
+     "id": "stop-2026-12-22-9",
+     "title": [
+      "京都塔與京都站",
+      "京都タワーと京都駅",
+      "Kyoto Tower and Kyoto Station"
+     ],
+     "body": [
+      [
+       "回京都站。大階段與鋼屋頂，拍了兩張。"
+      ],
+      [
+       "京都駅へ戻った。大階段と鋼の屋根を二枚。"
+      ],
+      [
+       "Back to Kyoto Station. Two shots of the grand staircase and steel roof."
+      ]
+     ],
+     "query": "京都駅",
+     "point": [
+      34.9858,
+      135.7588
+     ]
+    },
+    {
+     "id": "stop-2026-12-22-10",
+     "title": [
+      "京都おぶや京都站店晚餐與回程",
+      "京都おぶや京都駅店の夕食と帰路",
+      "Dinner at Kyoto Obuya, Kyoto Station, and the return"
+     ],
+     "body": [
+      [
+       "最後一餐是鯛魚芝麻醬茶泡飯。吃完去機場。茶杯放在行李裏面。"
+      ],
+      [
+       "最後の食事は鯛の胡麻だれ茶漬け。食べて空港へ。茶杯は荷物の中。"
+      ],
+      [
+       "Last meal: sea-bream sesame ochazuke. Then the airport. The tea cups were in my luggage."
+      ]
+     ],
+     "query": "京都おぶや 京都駅",
+     "point": [
+      34.9854,
+      135.758
+     ]
+    }
+   ]
+  }
+ ],
+ "courses": {
+  "kaji-intro": [
+   [
+    "店內",
+    "町家門面，櫃檯望進廚房，紅色爐灶。"
+   ],
+   [
+    "店内",
+    "町家の店構え。カウンターから厨房、赤い竈が見えた。"
+   ],
+   [
+    "The restaurant",
+    "Machiya frontage; red stove visible from the counter."
+   ]
+  ],
+  "kaji-sakizuke": [
+   [
+    "先付",
+    "先付放在真柚子殼裏面。旁邊一小碟柚子酒。"
+   ],
+   [
+    "先付",
+    "先付は本物の柚子の皮の器。横に柚子酒。"
+   ],
+   [
+    "Sakizuke (appetiser)",
+    "Sakizuke in a real yuzu shell, yuzu wine beside it."
+   ]
+  ],
+  "kaji-wan": [
+   [
+    "椀物",
+    "椀物。清湯，豆腐與蔬菜，揭蓋先聞到香。"
+   ],
+   [
+    "椀物",
+    "椀物。澄んだ汁に豆腐と野菜。蓋を開けると香った。"
+   ],
+   [
+    "Wanmono (soup)",
+    "Clear soup, tofu and vegetables. It smelled good when the lid came off."
+   ]
+  ],
+  "kaji-sashimi": [
+   [
+    "造里",
+    "刺身：鯛、本鮪、鰤，還有汲上湯葉。芥末旁邊棕色四方形那件是胖大海加寒天凝固的寄せ物，店員說的。"
+   ],
+   [
+    "造里",
+    "刺身は鯛、本鮪、鰤、汲み上げ湯葉。山葵の横の茶色い四角は胖大海と寒天の寄せ物。店員の説明。"
+   ],
+   [
+    "Sashimi",
+    "Tai, honmaguro, buri, yuba. The brown square by the wasabi is a yosemono of pangdahai set with agar — staff told us."
+   ]
+  ],
+  "kaji-tempura": [
+   [
+    "炸物",
+    "蝦霰揚、甘薯、萬願寺唐辛子天婦羅。蘸ちり酢，酸酸辣辣。"
+   ],
+   [
+    "揚物",
+    "海老の霰揚げ、さつまいも、万願寺唐辛子。ちり酢は酸っぱくて少し辛い。"
+   ],
+   [
+    "Fried dishes",
+    "Shrimp arare-age, sweet potato, Manganji pepper tempura. Chirizu: sour, a little hot."
+   ]
+  ],
+  "kaji-mugi": [
+   [
+    "麥豆腐",
+    "麥豆腐放在藍色小缽裏，上面是糯麥與紅葉形麩。"
+   ],
+   [
+    "麦豆腐",
+    "麦豆腐は青い小鉢。もち麦と紅葉形の麩。"
+   ],
+   [
+    "Barley tofu",
+    "Mugi-dofu in a blue bowl, mochi barley and maple-leaf fu on top."
+   ]
+  ],
+  "kaji-nimono": [
+   [
+    "煮物",
+    "煮物：蘿蔔、紅蘿蔔、香菇、芋頭。清淡。"
+   ],
+   [
+    "煮物",
+    "煮物。大根、人参、椎茸、芋。薄味。"
+   ],
+   [
+    "Simmered vegetables",
+    "Simmered vegetables. Lightly seasoned."
+   ]
+  ],
+  "kaji-rice": [
+   [
+    "御飯・漬物",
+    "飯、漬物、味噌湯。不多，剛剛好。"
+   ],
+   [
+    "御飯・香の物",
+    "ご飯、漬物、味噌汁。量はちょうどよかった。"
+   ],
+   [
+    "Rice and pickles",
+    "Rice, pickles, miso soup. Just enough."
+   ]
+  ],
+  "kaji-dessert": [
+   [
+    "甜品",
+    "酒粕核桃冰淇淋。很濃，記得這一道。"
+   ],
+   [
+    "甘味",
+    "酒粕と胡桃のアイスクリーム。濃くて、覚えている。"
+   ],
+   [
+    "Dessert",
+    "Sake-kasu walnut ice cream. Strong. I remember this one."
+   ]
+  ]
+ }
+}
